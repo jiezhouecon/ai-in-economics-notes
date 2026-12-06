@@ -1,10 +1,98 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI in Economics — lecture notes</title>
-<style>body{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;color:#222;line-height:1.5}
-h1{color:#00356B;font-weight:600}a{color:#00356B}li{margin:.4rem 0}</style></head><body>
-<h1>AI in Economics</h1><p>Yale University, Fall 2026 — lecture notes.</p><ul>
-<li><a href="lec1.html">Lecture 1: Latent Representations</a> · <a href="slides/lec1.pdf">slides (PDF)</a></li>
-<li>Lecture 2: LLM Agents · <a href="slides/lec2.pdf">slides (PDF)</a></li>
-<li>Lecture 3: Econometric Problems, Interpretability, and (Imperfect) Solutions · <a href="slides/lec3.pdf">slides (PDF)</a></li>
-<li>Lecture 4: Beyond Text: Multimodal Data and Models · <a href="slides/lec4.pdf">slides (PDF)</a></li>
-</ul></body></html>
+<meta name="description" content="Lecture notes and slides for AI in Economics, Yale University, Fall 2026.">
+<style>
+:root{--blue:#00356b;--blue2:#286dc0;--ink:#222;--muted:#5b6570;--rule:#dde3ea;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+--sans:"Source Sans Pro",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.5}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.5rem}
+.banner{background:linear-gradient(135deg,#00356b 0%,#054a8f 100%);color:#fff;padding:2.6rem 0 2.4rem}
+.eyebrow{margin:0 0 .5rem;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;opacity:.8}
+h1{margin:0;font-family:var(--serif);font-weight:600;font-size:2.3rem;line-height:1.15;letter-spacing:.01em}
+.lede{margin:.55rem 0 0;font-size:1.05rem;opacity:.9}
+.lectures{list-style:none;margin:1rem 0 0;padding:0}
+.lecture{display:grid;grid-template-columns:3.4rem 1fr;column-gap:.6rem;padding:1.6rem 0;border-bottom:1px solid var(--rule)}
+.num{font-family:var(--serif);font-size:2.5rem;line-height:1;color:var(--blue);opacity:.3;padding-top:.95rem}
+.meta{margin:0 0 .15rem;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+h2{margin:0;font-family:var(--serif);font-weight:600;font-size:1.4rem;line-height:1.25}
+h2 a{color:var(--blue);text-decoration:none}
+h2 a:hover{text-decoration:underline;text-underline-offset:.15em}
+.topics{list-style:none;margin:.5rem 0 0;padding:0;color:var(--muted);font-size:.95rem}
+.topics li{display:inline}
+.topics li+li::before{content:" \00b7\0020\0020";color:#a9b3bf}
+.links{margin:.85rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
+.btn{display:inline-block;padding:.3rem .8rem;border:1px solid var(--blue);border-radius:.25rem;font-size:.9rem;font-weight:600;color:var(--blue);background:#fff;text-decoration:none}
+.btn:hover{background:#eef3f9}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:#054a8f}
+.btn small{font-size:.75em;font-weight:400;opacity:.8;margin-left:.2em}
+a:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+footer{margin:1.5rem 0 3rem;font-size:.9rem;color:var(--muted)}
+footer a{color:var(--blue2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media (max-width:30rem){
+.wrap{padding:0 1.1rem}
+.banner{padding:2rem 0 1.8rem}
+h1{font-size:1.9rem}
+.lecture{grid-template-columns:2.3rem 1fr;column-gap:.4rem;padding:1.3rem 0}
+.num{font-size:1.9rem;padding-top:1.05rem}
+h2{font-size:1.25rem}
+}
+</style>
+</head>
+<body>
+<header class="banner"><div class="wrap">
+<p class="eyebrow">Yale University · Fall 2026</p>
+<h1>AI in Economics</h1>
+<p class="lede">Lecture notes and slides</p>
+</div></header>
+<main class="wrap">
+<ol class="lectures">
+<li class="lecture">
+<div class="num" aria-hidden="true">1</div>
+<div>
+<p class="meta">Lecture 1 · Oct 30, 2026</p>
+<h2><a href="lec1.html">Latent Representations</a></h2>
+<ul class="topics"><li>Measurement and Unstructured Data</li><li>Latent representations</li><li>Static word embeddings</li><li>Contextual embeddings and the transformer</li><li>From representation to research</li></ul>
+<p class="links"><a class="btn primary" href="lec1.html">Lecture notes</a><a class="btn" href="slides/lec1.pdf">Slides <small>PDF</small></a></p>
+</div>
+</li>
+<li class="lecture">
+<div class="num" aria-hidden="true">2</div>
+<div>
+<p class="meta">Lecture 2 · Nov 13, 2026</p>
+<h2><a href="slides/lec2.pdf">LLM Agents</a></h2>
+<ul class="topics"><li>What is an agent?</li><li>From a base model to an LLM agent</li><li>Characteristics of LLM System</li><li>Application in Empirical Research</li></ul>
+<p class="links"><a class="btn primary" href="slides/lec2.pdf">Slides <small>PDF</small></a></p>
+</div>
+</li>
+<li class="lecture">
+<div class="num" aria-hidden="true">3</div>
+<div>
+<p class="meta">Lecture 3 · Nov 20, 2026</p>
+<h2><a href="slides/lec3.pdf">Econometric Problems, Interpretability, and (Imperfect) Solutions</a></h2>
+<ul class="topics"><li>Econometric problems with AI-generated variables</li><li>Measurement error: (imperfect) solutions</li><li>Interpretability</li></ul>
+<p class="links"><a class="btn primary" href="slides/lec3.pdf">Slides <small>PDF</small></a></p>
+</div>
+</li>
+<li class="lecture">
+<div class="num" aria-hidden="true">4</div>
+<div>
+<p class="meta">Lecture 4 · Dec 4, 2026</p>
+<h2><a href="slides/lec4.pdf">Beyond Text: Multimodal Data and Models</a></h2>
+<ul class="topics"><li>Other modalities: the same recipe, another tokenizer</li><li>Combining modalities</li><li>Applications</li></ul>
+<p class="links"><a class="btn primary" href="slides/lec4.pdf">Slides <small>PDF</small></a></p>
+</div>
+</li>
+</ol>
+<footer>Course page: <a href="https://jiezhouecon.github.io/teaching/empirical-research-with-unstructured-data/">Empirical Research with Unstructured Data</a></footer>
+</main>
+</body>
+</html>
